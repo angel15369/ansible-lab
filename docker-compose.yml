@@ -1,0 +1,47 @@
+version: "3.9"
+
+services:
+
+  server1:
+    build: .
+    container_name: ubuntu1
+    ports:
+      - "2221:22"
+    networks:
+      - ansible_net
+
+  server2:
+    build: .
+    container_name: ubuntu2
+    ports:
+      - "2222:22"
+    networks:
+      - ansible_net
+
+  server3:
+    build: .
+    container_name: ubuntu3
+    ports:
+      - "2223:22"
+    networks:
+      - ansible_net
+
+  server4:
+    build: .
+    container_name: ubuntu4
+    ports:
+      - "2224:22"
+    networks:
+      - ansible_net
+
+  server5:
+    build: .
+    container_name: ubuntu5
+    ports:
+      - "2225:22"
+    networks:
+      - ansible_net
+
+networks:
+  ansible_net:
+    driver: bridge
